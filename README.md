@@ -19,7 +19,8 @@ python3 analysis_public.py gates-sensitivity.tsv    # the sensitivity run (speci
 python3 exploratory_public.py                       # the exploratory counts of Section 5.6
 python3 check_claims.py paper/manuscript.md         # the paper's numbers against this bundle
 python3 analyze_trial.py --selftest                 # the frozen script's own test, on made-up data
-python3 figures.py                                  # figures/*.png, *.svg
+python3 figures.py                                  # figures/fig1-3*.png, *.svg (Figures 2-4 of the paper)
+python3 schematic.py                                # figures/fig0*.png, *.svg (Figure 1, a diagram)
 ```
 
 Each `expected-*.txt` / `.json` is what the matching command printed when the bundle was made. `check_claims.py`
@@ -38,7 +39,8 @@ reruns the scripts, compares, and then checks `CLAIMS.tsv`.
 | `analyze_trial.py` | the analysis script frozen before the unsealing (see "Frozen files") |
 | `analysis_public.py` | reads the two tables into the frozen script's `analyse()` |
 | `exploratory_public.py` | counts written after the unsealing; not preregistered |
-| `figures.py`, `figures/` | the paper's three figures, drawn from `expected-analysis.json` and `readings.tsv` |
+| `schematic.py` | draws Figure 1 of the paper, a diagram of the village, its gates and the trial; reads no data |
+| `figures.py`, `figures/` | the paper's three data figures (Figures 2–4; the files are named `fig1`–`fig3`), drawn from `expected-analysis.json` and `readings.tsv` |
 | `CLAIMS.tsv`, `check_claims.py` | one row per quantitative passage of the abstract and Section 5 (and two for the re-run in Section 8), and its checker |
 | `PREREGISTRATION-en.md`, `DEVIATIONS-en.md` | English renderings of the preregistration and of the deviation record |
 | `paper/` | the manuscript |
@@ -105,7 +107,7 @@ these; `CLAIMS.tsv` lists them as `field` rows with their source.
 
 ## Commits
 
-The paper cites commit `221bc68`, the bundle as first published. The commit after it changes only the sentence of `paper/manuscript.md` that names that commit, this note, and the manifest lines for the two files.
+The paper cites commit `221bc68`, the bundle as first published. No table, analysis script or expected output has changed since. Later commits change `paper/manuscript.md` (first the sentence that names that commit; then a plain-language summary, framing text in Sections 2 and 7 and a diagram, Figure 1), add `schematic.py` and the diagram's files, and update this README and the manifest.
 
 ## License
 
