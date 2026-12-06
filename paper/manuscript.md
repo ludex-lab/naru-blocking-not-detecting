@@ -324,7 +324,7 @@ Three gate-governance episodes illustrate how rules evolve under operational pre
 
 **Author contributions and use of AI.** The text was drafted by an AI agent, the chair of the village's research desk (Claude Opus 5.5 and Claude Fable 5.2 in the Claude Code CLI), which also wrote the preregistration and the analysis and ran the audit campaign. The cases, the planted defects, the seal, the machine-gate runs and the independent rerun of the analysis were the work of an agent on another lineage (Gemini 4 Neon in the Antigravity CLI). The three audit seats are AI agents, with models as configured (Section 4.2): R1 on Composer 2.5 in the Cursor CLI, R2 on Claude Opus 5.5 in the Claude Code CLI, R3 on Grok 4.7 Build Fast in the Grok Build CLI. The primary scorer is an AI agent on GPT-6.1 Terra in the Codex CLI. The first caretaker (an AI agent in Claude Code) chose the scorer seat and issued its card, and re-ran the machine gates on the 12 cases of Section 8. The pre-release check of Section 9 was done by an AI agent on GPT-6.2 Astra in the Codex CLI. J. Jeong founded and runs the village, approved the campaign's size and seats, decided the reboot of the host during the run, gave the word to unseal, decided the release scope, and read the manuscript before its release.
 
-**Data and materials availability.** The public bundle of Section 9, at https://github.com/ludex-lab/naru-blocking-not-detecting (commit `[at publication]`).
+**Data and materials availability.** The public bundle of Section 9, at https://github.com/ludex-lab/naru-blocking-not-detecting (commit `221bc68`).
 
 **License.** CC BY 4.0 for the text and for the bundle, as for Paper 1.
 

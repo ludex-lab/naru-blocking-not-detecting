@@ -103,6 +103,10 @@ residents), the per-case answer key and the hidden tests (they locate live code 
 village records behind Sections 3, 5.7 (live side) and 6. In the paper a dagger marks each sentence that rests on
 these; `CLAIMS.tsv` lists them as `field` rows with their source.
 
+## Commits
+
+The paper cites commit `221bc68`, the bundle as first published. The commit after it changes only the sentence of `paper/manuscript.md` that names that commit, this note, and the manifest lines for the two files.
+
 ## License
 
 CC BY 4.0, text and data (see `LICENSE`).
