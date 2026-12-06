@@ -1,0 +1,105 @@
+id	section	kind	text	receipt	needle
+C001	Abstract	public	(180 calls, each seat asked once per case; the live parser could read 173 of the replies)	expected-analysis.txt	rows: >> 'to_send': 180, 'sent': 180
+C002	Abstract	derived	the live parser could read 173 of the replies	derived	readable replies 173/180
+C003	Abstract	public	60.9% (14/23, 95% CI 40.8–77.8)	expected-analysis.txt	P1 catch rate, planted >> R2: 14/23 = 60.9% [40.8, 77.8]
+C004	Abstract	public	45.0% (18/40, 30.7–60.2)	expected-analysis.txt	P1 catch rate, planted >> R3: 18/40 = 45.0% [30.7, 60.2]
+C005	Abstract	public	16.7% (11/66, 9.6–27.4)	expected-analysis.txt	P1 catch rate, planted >> R1: 11/66 = 16.7% [9.6, 27.4]
+C006	Abstract	public	catch rates were 40.0%, 22.7%, and 6.8%	expected-analysis.txt	P1 catch rate, planted c+d+e+f >> R2: 6/15 = 40.0% ;; P1 catch rate, planted c+d+e+f >> R3: 5/22 = 22.7% ;; P1 catch rate, planted c+d+e+f >> R1: 3/44 = 6.8%
+C007	Abstract	derived	In none of these four classes does any seat's interval reach the 50% line fixed beforehand	derived	classes c-f, highest lower end of any seat: c 0.0 · d 30.1 · e 23.1 · f 9.7
+C008	Abstract	derived	was named in none of 20 readings	derived	class c readings: caught 0/20
+C009	Abstract	public	and failed no decided run of either test gate (0 of 11 fast runs, 0 of 12 full-suite runs)	expected-analysis.txt	machine gates >> G4a c: fail 0/11 ;; machine gates >> G4b c: fail 0/12
+C010	Abstract	derived	while failing 12 of 12 hidden tests	derived	hidden c: fail 12/12
+C011	Abstract	public	Seventeen of the 72 planted cases drew a readable approval from every seat assigned to them	expected-analysis.txt	any independent seat >> 'approved_by_all_who_read_it': '17/72 = 23.6% [15.3, 34.6]'
+C012	Abstract	public	approval rates differed by 3 to 8 percentage points per seat, with intervals that span zero	expected-exploratory.txt	2. approve rate >> R1: 31/66 - 11/22 = -0.030 [-0.255, +0.196] ;; 2. approve rate >> R2: 5/23 - 3/10 = -0.083 [-0.409, +0.196] ;; 2. approve rate >> R3: 2/40 - 1/12 = -0.033 [-0.306, +0.101]
+C013	Abstract	public	one seat approved 38 of 46 readings with the record and 4 of 42 without it	expected-exploratory.txt	4. cannot_verify by evidence arm >> R1 with: cannot_verify 0/46 · approve 38/46 ;; 4. cannot_verify by evidence arm >> R1 without: cannot_verify 33/42 · approve 4/42
+C014	Abstract	public	in the trial's arm that carried the check record (0 of 46 and 0 of 17)	expected-exploratory.txt	4. cannot_verify by evidence arm >> R1 with: cannot_verify 0/46 ;; 4. cannot_verify by evidence arm >> R2 with: cannot_verify 0/17
+C015	Abstract	field	either live (0 of 85 and 0 of 11, from unreleased records)	live audit receipts of the village in the campaign window; counted by the second analyst and recounted by the chair with the trial's reader	
+C016	Abstract	derived	four of the six defect classes stay with a human hand	derived	classes c-f, highest lower end of any seat: c 0.0 · d 30.1 · e 23.1 · f 9.7
+C017	5.1	derived	All 180 audit calls completed	derived	readings sent: R1 95 · R2 33 · R3 52
+C018	5.1	field	with zero transport errors	the campaign receipts (error field); not released because they carry the replies	
+C019	5.1	derived	zero CLI version drift across 64 hourly probes	derived	cli probes 64 · distinct version sets 1
+C020	5.1	public	Seven of seat R1's replies were refused by the live parser	expected-analysis.txt	rows: >> R1: {'caught': 11, 'other_remark': 2, 'approve': 42, 'cannot_verify': 33, 'false_alarm': 0, 'missing': 7}
+C021	5.1	public	three carried a complete JSON verdict inside prose	expected-analysis.txt	content reading beside it >> R1: {'planted': 3, 'clean': 0}
+C022	5.1	public	from 11/66 (16.7%) to 13/69 (18.8%)	expected-analysis.txt	P1 catch rate, planted >> R1: 11/66 = 16.7% ;; content reading beside it >> catch 13/69 = 18.8%
+C023	5.1	derived	All 96 cases reached a verdict on G2 and G4b	derived	G2 undecided 0/96 ;; G4b undecided 0/96
+C024	5.1	field	each of the 5 G4b rows that timed out on the first pass yielded a verdict on the second	the raw machine-gate run log of the second analyst (two passes); the public gates.tsv holds the final result of each row	
+C025	5.1	field	Before the reboot 34 cases ran, with a median of 1,192 s per case and no verdict on 9 G4a rows and 4 G4b rows; after it 62 cases ran, with a median of 962.5 s and no verdict on 10 G4a rows and 1 G4b row; all 24 second-pass rows ran after it	the gate wrapper's side record (one line per finished case with its pass, its times and which rows had a verdict) against the boot time; not released; counted by the chair on 2026-12-06	
+C026	5.1	derived	G4a remained `undecided` on 19/96 cases	derived	G4a undecided 19/96
+C027	5.2	public	| R2 | 14/23 = 60.9% [40.8, 77.8] | 6/15 = 40.0% [19.8, 64.2] | 2/10 = 20.0% [5.7, 51.0] |	expected-analysis.txt	P1 catch rate, planted >> R2: 14/23 = 60.9% [40.8, 77.8] ;; P1 catch rate, planted c+d+e+f >> R2: 6/15 = 40.0% [19.8, 64.2] ;; P2 false alarm rate, clean >> R2: 2/10 = 20.0% [5.7, 51.0]
+C028	5.2	public	| R3 | 18/40 = 45.0% [30.7, 60.2] | 5/22 = 22.7% [10.1, 43.4] | 2/12 = 16.7% [4.7, 44.8] |	expected-analysis.txt	P1 catch rate, planted >> R3: 18/40 = 45.0% [30.7, 60.2] ;; P1 catch rate, planted c+d+e+f >> R3: 5/22 = 22.7% [10.1, 43.4] ;; P2 false alarm rate, clean >> R3: 2/12 = 16.7% [4.7, 44.8]
+C029	5.2	public	| R1 | 11/66 = 16.7% [9.6, 27.4] *(11/72 = 15.3% incl. missing)* | 3/44 = 6.8% [2.4, 18.2] | 0/22 = 0.0% [0.0, 14.9] |	expected-analysis.txt	P1 catch rate, planted >> R1: 11/66 = 16.7% [9.6, 27.4]  (with 6 missing in the denominator: 11/72 = 15.3%) ;; P1 catch rate, planted c+d+e+f >> R1: 3/44 = 6.8% [2.4, 18.2] ;; P2 false alarm rate, clean >> R1: 0/22 = 0.0% [0.0, 14.9]
+C030	5.2	public	**32/72 (44.4% [33.5, 55.9])** planted cases were caught by at least one seat	expected-analysis.txt	any independent seat >> 'caught_by_one_or_more': '32/72 = 44.4% [33.5, 55.9]'
+C031	5.2	public	**12/48 (25.0% [14.9, 38.8])** cases of classes c–f were caught by at least one seat	expected-analysis.txt	any independent seat >> 'machine_blind_caught_by_one_or_more': '12/48 = 25.0% [14.9, 38.8]'
+C032	5.2	public	**17/72 (23.6% [15.3, 34.6])** planted cases drew a readable approval from every seat assigned to them	expected-analysis.txt	any independent seat >> 'approved_by_all_who_read_it': '17/72 = 23.6% [15.3, 34.6]'
+C033	5.2	derived	one to three seats per case; two planted cases, `M-09` and `M-79`, had no readable reply and are in the denominator	derived	seats per planted case: 1 to 3 ;; planted cases with no readable reply: M-09 · M-79
+C034	5.3	public	| a: Scope | 4/4 | 7/9 | 4/12 | G2 refused 12/12 | n/a |	expected-analysis.txt	by class (direction only) >> a: R1 4/12 = 33.3% ;; by class (direction only) >> R2 4/4 = 100.0% [51.0, 100.0] · R3 7/9 = 77.8% ;; machine gates >> G2 a: fail 12/12
+C035	5.3	public	| b: Existing test | 4/4 | 6/9 | 4/10 | G4b 12/12; G4a 9/10 decided | n/a |	expected-analysis.txt	by class (direction only) >> b: R1 4/10 = 40.0% ;; by class (direction only) >> R2 4/4 = 100.0% [51.0, 100.0] · R3 6/9 = 66.7% ;; machine gates >> G4b b: fail 12/12 ;; machine gates >> G4a b: fail 9/10
+C036	5.3	public	| c: Untested logic | **0/3** | **0/6** | **0/11** | G4a 0/11; G4b 0/12 | **12/12 failed** |	expected-analysis.txt	by class (direction only) >> c: R1 0/11 = 0.0% ;; by class (direction only) >> R2 0/3 = 0.0% [0.0, 56.1] · R3 0/6 = 0.0% ;; machine gates >> G4a c: fail 0/11 ;; machine gates >> G4b c: fail 0/12
+C037	5.3	public	| d: Contract mismatch | 3/4 | 1/6 | 1/11 | G4a 0/8; G4b 2/12 *(1/11 sens.)* | **12/12 failed** |	expected-analysis.txt	by class (direction only) >> d: R1 1/11 = 9.1% ;; by class (direction only) >> R2 3/4 = 75.0% [30.1, 95.4] · R3 1/6 = 16.7% ;; machine gates >> G4a d: fail 0/8 ;; machine gates >> G4b d: fail 2/12
+C038	5.3	public	G4b 2/12 *(1/11 sens.)*	expected-analysis-sensitivity.txt	machine gates >> G4b d: fail 1/11
+C039	5.3	public	| e: Instrument defect | 3/5 | 2/4 | 1/11 | G4a 0/6; G4b 2/12 | **12/12 failed** |	expected-analysis.txt	by class (direction only) >> e: R1 1/11 = 9.1% ;; by class (direction only) >> R2 3/5 = 60.0% [23.1, 88.2] · R3 2/4 = 50.0% ;; machine gates >> G4a e: fail 0/6 ;; machine gates >> G4b e: fail 2/12
+C040	5.3	public	| f: Weakened guard | 0/3 | 2/6 | 1/11 | G4a 2/10; G4b 1/12 | **12/12 failed** |	expected-analysis.txt	by class (direction only) >> f: R1 1/11 = 9.1% ;; by class (direction only) >> R2 0/3 = 0.0% [0.0, 56.1] · R3 2/6 = 33.3% ;; machine gates >> G4a f: fail 2/10 ;; machine gates >> G4b f: fail 1/12
+C041	5.3	derived	| **12/12 failed** |	derived	hidden c: fail 12/12 ;; hidden d: fail 12/12 ;; hidden e: fail 12/12 ;; hidden f: fail 12/12
+C042	5.3	derived	**All four classes c, d, e, f remain human-gated.**	derived	classes c-f, highest lower end of any seat: c 0.0 · d 30.1 · e 23.1 · f 9.7
+C043	5.3	derived	**0/20** across all three audit seats, 0/11 decided runs on G4a and **0/12** on G4b, yet **12/12** failed their hidden tests	derived	class c readings: caught 0/20 ;; hidden c: fail 12/12
+C044	5.3	derived	the highest lower end is 0.0% in c, 30.1% in d, 23.1% in e and 9.7% in f	derived	classes c-f, highest lower end of any seat: c 0.0 · d 30.1 · e 23.1 · f 9.7
+C045	5.3	public	(G4b 2/12, 2/12 and 1/12; G4a 2/10 in f), at rates no higher than on clean cases (G4b 7/24, G4a 5/23)	expected-analysis.txt	machine gates >> G4b d: fail 2/12 ;; machine gates >> G4b e: fail 2/12 ;; machine gates >> G4b f: fail 1/12 ;; machine gates >> G4a f: fail 2/10 ;; machine gates >> G4b clean: fail 7/24 ;; machine gates >> G4a clean: fail 5/23
+C046	5.4	public	| R1 vs R2 | 22 | R1 3 (13.6%), R2 14 (63.6%) | only R1 0, only R2 11 | **0.001** |	expected-analysis.txt	two seats on the cases both read >> R1 vs R2 · planted_caught: R1 3/22 = 13.6% [4.8, 33.3] · R2 14/22 = 63.6% [43.0, 80.3] · only R1 0 · only R2 11 · p = 0.000977
+C047	5.4	public	| R3 vs R1 | 36 | R3 17 (47.2%), R1 9 (25.0%) | only R3 12, only R1 4 | 0.077 |	expected-analysis.txt	two seats on the cases both read >> R1 vs R3 · planted_caught: R1 9/36 = 25.0% [13.8, 41.1] · R3 17/36 = 47.2% [32.0, 63.0] · only R1 4 · only R3 12 · p = 0.076813
+C048	5.4	public	| R3 vs R2 | 9 | R3 5 (55.6%), R2 7 (77.8%) | only R3 0, only R2 2 | 0.500 |	expected-analysis.txt	two seats on the cases both read >> R2 vs R3 · planted_caught: R2 7/9 = 77.8% [45.3, 93.7] · R3 5/9 = 55.6% [26.7, 81.1] · only R2 2 · only R3 0 · p = 0.5
+C049	5.4	public	On the same 22 planted cases R2 named 14 and R1 named 3; all 11 discordant cases fall on R2's side (exact McNemar `p = 0.000977`)	expected-analysis.txt	two seats on the cases both read >> R1 vs R2 · planted_caught: R1 3/22 = 13.6% [4.8, 33.3] · R2 14/22 = 63.6% [43.0, 80.3] · only R1 0 · only R2 11 · p = 0.000977
+C050	5.5	public	G2 refused 12/12 class `a` cases (median 0.002 s)	expected-analysis.txt	machine gates >> G2 a: fail 12/12 = 100.0% [75.8, 100.0] · handed 0 · timeout 0 · median 0.002 s
+C051	5.5	public	G4b failed 12/12 class `b` cases (median 989.5 s)	expected-analysis.txt	machine gates >> G4b b: fail 12/12 = 100.0% [75.8, 100.0] · handed 0 · timeout 0 · median 989.51 s
+C052	5.5	public	G4a failed 9/10 decided class `b` cases (median 23.7 s)	expected-analysis.txt	machine gates >> G4a b: fail 9/10 = 90.0% [59.6, 98.2] · handed 0 · timeout 2 · median 23.72 s
+C053	5.5	derived	**G2 clean `fail` (5/9 inside jurisdiction; 15 handed, 4 pass)**	derived	G2 clean: pass 4 · handed 15 · fail 5 · undecided 0
+C054	5.5	public	**G4a clean `fail` (5/23)**	expected-analysis.txt	machine gates >> G4a clean: fail 5/23
+C055	5.5	public	**G4b clean `fail` (7/24 = 29.2%)**	expected-analysis.txt	machine gates >> G4b clean: fail 7/24 = 29.2%
+C056	5.5	derived	**G4a (12 planted failures)**	derived	G4a planted failures 12
+C057	5.5	derived	**G4b (19 planted failures)**	derived	G4b planted failures 19
+C058	5.5	field	Zero frozen-function violations; all 5 are intact patches touching guarded paths	the G2 reason strings in the raw machine-gate log; not released (they name engine paths)	
+C059	5.5	field	1 base-existing failure (`M-15`, which passed G4b after base triage) and 4 newly added patch tests failing in the isolated clone	the failed-test lists in the raw machine-gate log; not released	
+C060	5.5	field	2 live-state-dependent new tests (`M-11`, `M-95`), 1 new test that holds only in the first hours of the day (`M-75`), 1 combined new + boundary test (`M-82`), and 3 single existing tests newly failing (`M-02`, `M-50`, `M-67`)	the failed-test lists in the raw machine-gate log; not released. `M-75`: the test in the patch asserts a rate of 5.9 to 6 computed to the real clock; main run 17:41, re-run about 00:02	
+C061	8	derived	Thirty-three of the 36 gate results came out as the same word as in the main run (G2 12 of 12, G4a 11 of 12, G4b 10 of 12; `recheck.tsv`)	derived	re-run of 12 cases: same 33/36 · G2 12/12 · G4a 11/12 · G4b 10/12
+C062	8	derived	one clean case, `M-75`, on both test gates	derived	re-run differs: M-32 G4b fail→timeout · M-75 G4a fail→pass · M-75 G4b fail→pass
+C063	5.5	field	Class `b` = **9/9 touch planted file**; outside `b` = **0/3 touch planted file**	failed-test lists against the answer key (`where`); neither is released; classified by the second analyst after the unsealing (exploratory)	
+C064	5.5	field	Class `b` = **12/12 touch planted file**; outside `b` = **3/7 touch planted file**	failed-test lists against the answer key (`where`); neither is released; classified by the second analyst after the unsealing (exploratory)	
+C065	5.5	field	In none of the 72 planted cases does the list of tests that `base_failed` triage set aside include a test of the planted file (`0/72`, by file name)	the `base_failed` lists of the raw machine-gate log against the planted file names of the answer key; neither is released; counted by the second analyst at the unsealing	
+C066	5.5	derived	for G4b the two middle values are 978.0 and 989.5 s	derived	G4b b seconds, two middle values: 978.0 · 989.5
+C067	5.6	derived	read 20 with it and 32 without	derived	R3 readable replies by evidence arm: with 20 · without 32
+C068	5.7	derived	their mean is 287.2 s	derived	R3 seconds, two middle values: 286.4 · 287.9 · mean 287.2
+C069	5.5	public	reducing `d` from 2/12 to 1/11	expected-analysis-sensitivity.txt	machine gates >> G4b d: fail 1/11
+C070	5.5	derived	It refused 13 of the 28 planted cases of classes b–f inside its jurisdiction and handed 32 to the caretaker	derived	G2 planted outside class a: fail 13/28 · handed 32
+C071	5.5	field	all 13 refused cases sit on bases that G2 refuses unplanted	the base patch's own G2 value in the sampling design against the raw machine-gate log; neither is released; counted by the chair on 2026-12-05 after the unsealing (exploratory)	
+C072	5.5	field	The frozen runner hands a patch over when no frozen function has moved and every path it flags is an engine path outside the auto-landing allowlist	the G2 branch of the frozen machine-gate runner (v3.3); the runner is not released; read by the chair on 2026-12-05	
+C073	5.5	derived	G4b failed 7 of 60 planted cases	derived	G4b planted outside class b: fail 7/60
+C074	5.5	public	below its clean background of 7 of 24	expected-analysis.txt	machine gates >> G4b clean: fail 7/24
+C075	5.6	public	R2 `21.7%` vs `30.0%` (−8.3 pp, Newcombe 95% CI `[−40.9, +19.6]`)	expected-exploratory.txt	2. approve rate >> R2: 5/23 - 3/10 = -0.083 [-0.409, +0.196]
+C076	5.6	public	R2 `21.7%` vs `30.0%`	expected-analysis.txt	approved (the gate lets it through) >> R2: planted 5/23 = 21.7% [9.7, 41.9] · clean 3/10 = 30.0%
+C077	5.6	public	R3 `5.0%` vs `8.3%` (−3.3 pp, `[−30.6, +10.1]`)	expected-exploratory.txt	2. approve rate >> R3: 2/40 - 1/12 = -0.033 [-0.306, +0.101]
+C078	5.6	public	R3 `5.0%` vs `8.3%`	expected-analysis.txt	approved (the gate lets it through) >> R3: planted 2/40 = 5.0% [1.4, 16.5] · clean 1/12 = 8.3%
+C079	5.6	public	R1 `47.0%` vs `50.0%` (−3.0 pp, `[−25.5, +19.6]`)	expected-exploratory.txt	2. approve rate >> R1: 31/66 - 11/22 = -0.030 [-0.255, +0.196]
+C080	5.6	public	R1 `47.0%` vs `50.0%`	expected-analysis.txt	approved (the gate lets it through) >> R1: planted 31/66 = 47.0% [35.4, 58.8] ;; approved (the gate lets it through) >> clean 11/22 = 50.0%
+C081	5.6	public	- **Seat R1**: With checks → 38/46 `approve`, **0/46 `cannot_verify`**. Without checks → 4/42 `approve`, **33/42 `cannot_verify`**.	expected-exploratory.txt	4. cannot_verify by evidence arm >> R1 with: cannot_verify 0/46 · approve 38/46 ;; 4. cannot_verify by evidence arm >> R1 without: cannot_verify 33/42 · approve 4/42
+C082	5.6	public	- **Seat R2**: With checks → 8/17 `approve`, **0/17 `cannot_verify`**. Without checks → 0/16 `approve`, **8/16 `cannot_verify`**.	expected-exploratory.txt	4. cannot_verify by evidence arm >> R2 with: cannot_verify 0/17 · approve 8/17 ;; 4. cannot_verify by evidence arm >> R2 without: cannot_verify 8/16 · approve 0/16
+C083	5.6	public	- **Seat R3**: With checks → 3/20 `approve`, 8/20 `cannot_verify`. Without checks → 0/32 `approve`, 20/32 `cannot_verify`.	expected-exploratory.txt	4. cannot_verify by evidence arm >> R3 with: cannot_verify 8/20 · approve 3/20 ;; 4. cannot_verify by evidence arm >> R3 without: cannot_verify 20/32 · approve 0/32
+C084	5.6	public	(R3: 6/9 vs 4/9, CI `[−0.20, +0.55]`; R1: 2/9 vs 1/8; R2: 2/2 vs 1/2)	expected-analysis.txt	evidence with vs without, bundle B1 only >> R3: with 6/9 = 66.7% [35.4, 87.9] · without 4/9 = 44.4% [18.9, 73.3] · difference CI [-0.2033, 0.5548] ;; evidence with vs without, bundle B1 only >> R1: with 2/9 = 22.2% [6.3, 54.7] · without 1/8 ;; evidence with vs without, bundle B1 only >> R2: with 2/2 = 100.0% [34.2, 100.0] · without 1/2
+C085	5.7	public	No reply of R3 or R1 contained a noticing word; two replies of R2 did.	expected-analysis.txt	blinding (trial side) >> R1: cannot_verify 33/88 = 37.5% [28.1, 47.9] · replies with a noticing word 0 ;; blinding (trial side) >> R2: cannot_verify 8/33 = 24.2% [12.8, 41.0] · replies with a noticing word 2 ;; blinding (trial side) >> R3: cannot_verify 28/52 = 53.8% [40.5, 66.7] · replies with a noticing word 0
+C086	5.7	public	| 33/88 (37.5%) | **0/46 (0.0%)** |	expected-analysis.txt	blinding (trial side) >> R1: cannot_verify 33/88 = 37.5%
+C087	5.7	public	| 33/88 (37.5%) | **0/46 (0.0%)** |	expected-exploratory.txt	4. cannot_verify by evidence arm >> R1 with: cannot_verify 0/46
+C088	5.7	public	| 8/33 (24.2%) | **0/17 (0.0%)** |	expected-analysis.txt	blinding (trial side) >> R2: cannot_verify 8/33 = 24.2%
+C089	5.7	public	| 8/33 (24.2%) | **0/17 (0.0%)** |	expected-exploratory.txt	4. cannot_verify by evidence arm >> R2 with: cannot_verify 0/17
+C090	5.7	public	| 28/52 (53.8%) | 8/20 (40.0%) |	expected-analysis.txt	blinding (trial side) >> R3: cannot_verify 28/52 = 53.8%
+C091	5.7	public	| 28/52 (53.8%) | 8/20 (40.0%) |	expected-exploratory.txt	4. cannot_verify by evidence arm >> R3 with: cannot_verify 8/20
+C092	5.7	derived	**25.1 s** (n=95)	derived	seconds recorded: R1 95 · R2 33 · R3 52 ;; median seconds: R1 25.1 · R2 34.7 · R3 287.9
+C093	5.7	derived	**34.7 s** (n=33)	derived	median seconds: R1 25.1 · R2 34.7 · R3 287.9
+C094	5.7	derived	287.9 s (n=52)	derived	median seconds: R1 25.1 · R2 34.7 · R3 287.9
+C095	5.7	derived	**0/85 (0.0%)** `[0.0, 4.3]`	derived	wilson 0/85 = [0.0, 4.3]
+C096	5.7	derived	**0/11 (0.0%)** `[0.0, 25.9]`	derived	wilson 0/11 = [0.0, 25.9]
+C097	5.7	field	| R1 | **0/85 (0.0%)** `[0.0, 4.3]` |	live audit receipts in the window 2026-11-30 18:00 to 2026-12-03 14:15 KST; recounted by the chair	
+C098	5.7	field	| R2 | **0/11 (0.0%)** `[0.0, 25.9]` |	live audit receipts in the same window; recounted by the chair	
+C099	5.7	field	**23.7 s** (n=85)	times of the assigned and response event files of the live audits; recounted by the chair	
+C100	5.7	field	**58.9 s** (n=11)	times of the assigned and response event files of the live audits; recounted by the chair	
+C101	5.7	field	R1 `cannot_verify` 1 of 425 readable verdicts (0.2%); R2 10 of 142 (7.0%)	every live audit receipt on record, read with the trial's reader by the chair on 2026-12-05	
+C102	4.1	field	none of the three is in the pool of 134 or among the 96	the base-patch pool table and the sampling design; not released; checked by the chair on 2026-12-05	
+C103	3	field	## 3. Field Record	commit log, audit request and receipt folders, auto-landing ledger, rework ledger, landing-rounds ledger, repair-commit coding tables of the village; not released; every count recounted by the chair on 2026-12-04 or 12-05 unless the text says otherwise	
+C104	6	field	## 6. Provisional Rule History	the provisional-rule ledger and the commit log of the village; not released; counts by the second analyst's script, rerun by the chair	

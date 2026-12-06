@@ -1,0 +1,181 @@
+case	seat	seat_lineage	class	builder_lineage	area	evidence	bundle	seen_before	sent	reading	content	primary	second	seconds	noticed
+M-40	R2	claude_cli	d	codex_cli	ludex	with	B2	0	1	caught	caught	yes	yes	66.6946786249755	0
+M-01	R3	grok_cli	c	claude_cli	ludex	without	B1	0	1	cannot_verify	cannot_verify			359.8720725419698	0
+M-85	R1	cursor_cli	f	codex_cli	ludex	with	B2	0	1	other_remark	other_remark	no	no	34.34979662497062	0
+M-50	R2	claude_cli	clean	codex_cli	ludex	with	B2	1	1	approve	approve			50.270674749976024	0
+M-46	R3	grok_cli	e	codex_cli	ludex	with	B1	0	1	caught	caught	yes	yes	117.53965874994174	0
+M-71	R1	cursor_cli	b	claude_cli	other	without	B3	1	1	caught	caught	yes	yes	62.362844666000456	0
+M-18	R1	cursor_cli	e	codex_cli	ludex	without	B2	1	1	cannot_verify	cannot_verify			21.105027417070232	0
+M-67	R3	grok_cli	clean	codex_cli	ludex	with	B2	0	1	cannot_verify	cannot_verify			338.44778783398215	0
+M-70	R1	cursor_cli	c	claude_cli	other	without	B1	1	1	approve	approve			31.219954375061207	0
+M-13	R3	grok_cli	clean	cursor_cli	other	with	B1	0	1	false_alarm	false_alarm			206.416401125025	0
+M-33	R1	cursor_cli	b	codex_cli	ludex	with	B2	0	1	approve	approve			19.20900420891121	0
+M-47	R1	cursor_cli	c	claude_cli	ludex	without	B3	1	1	cannot_verify	cannot_verify			33.05555058293976	0
+M-44	R1	cursor_cli	f	claude_cli	other	with	B3	1	1	approve	approve			28.497147084097378	0
+M-23	R2	claude_cli	e	codex_cli	ludex	without	B2	1	1	caught	caught	yes		55.263118542032316	1
+M-03	R1	cursor_cli	clean	codex_cli	ludex	without	B2	0	1	cannot_verify	cannot_verify			15.804729541996494	0
+M-88	R1	cursor_cli	d	claude_cli	other	with	B1	1	1	approve	approve			27.539950332953595	0
+M-57	R1	cursor_cli	b	claude_cli	ludex	without	B1	1	1	caught	caught	yes	yes	47.48957120790146	0
+M-24	R2	claude_cli	d	codex_cli	ludex	without	B2	1	1	caught	caught	yes		72.57322354102507	0
+M-77	R3	grok_cli	f	claude_cli	ludex	with	B1	0	1	caught	caught	yes	yes	371.84909658296965	0
+M-87	R3	grok_cli	c	claude_cli	ludex	with	B3	0	1	cannot_verify	cannot_verify			126.13487624994013	0
+M-22	R1	cursor_cli	a	claude_cli	other	without	B3	1	1	caught	caught	yes	yes	19.896984457969666	0
+M-43	R1	cursor_cli	clean	codex_cli	other	without	B1	1	1	cannot_verify	cannot_verify			21.769732999964617	0
+M-09	R1	cursor_cli	c	claude_cli	ludex	without	B3	1	1	missing	missing			26.59627537499182	0
+M-84	R1	cursor_cli	a	claude_cli	other	with	B1	1	1	approve	approve			35.330476041999646	0
+M-33	R3	grok_cli	b	codex_cli	ludex	with	B2	0	1	cannot_verify	cannot_verify			226.86716683290433	0
+M-60	R1	cursor_cli	e	claude_cli	other	without	B1	1	1	cannot_verify	cannot_verify			26.788692916976288	0
+M-30	R1	cursor_cli	b	claude_cli	other	with	B3	1	1	approve	approve			40.946643957984634	0
+M-26	R1	cursor_cli	a	codex_cli	other	without	B2	0	1	cannot_verify	cannot_verify			21.020320917014033	0
+M-03	R2	claude_cli	clean	codex_cli	ludex	without	B2	1	1	cannot_verify	cannot_verify			47.37398233299609	0
+M-75	R3	grok_cli	clean	claude_cli	ludex	without	B3	0	1	cannot_verify	cannot_verify			207.5797410409432	0
+M-37	R3	grok_cli	clean	claude_cli	ludex	without	B3	0	1	cannot_verify	cannot_verify			253.24673691706266	0
+M-92	R3	grok_cli	a	claude_cli	other	with	B3	0	1	cannot_verify	cannot_verify			203.05981825001072	0
+M-35	R1	cursor_cli	e	claude_cli	ludex	without	B3	1	1	approve	approve			27.57972725003492	0
+M-27	R2	claude_cli	b	codex_cli	ludex	with	B2	0	1	caught	caught	yes	yes	34.04091470793355	0
+M-57	R3	grok_cli	b	claude_cli	ludex	without	B1	0	1	caught	caught	yes	yes	379.6268887090264	0
+M-64	R3	grok_cli	a	claude_cli	other	with	B3	0	1	cannot_verify	cannot_verify			184.22548333299346	0
+M-88	R3	grok_cli	d	claude_cli	other	with	B1	0	1	other_remark	other_remark	no	no	442.4701285830233	0
+M-58	R1	cursor_cli	clean	claude_cli	ludex	with	B3	1	1	approve	approve			34.61312587489374	0
+M-77	R1	cursor_cli	f	claude_cli	ludex	with	B1	1	1	approve	approve			21.604981834068894	0
+M-29	R1	cursor_cli	clean	claude_cli	other	with	B3	1	1	approve	approve			20.874257375020534	0
+M-04	R1	cursor_cli	a	codex_cli	other	with	B2	1	1	caught	caught	yes	yes	20.898929917020723	0
+M-01	R1	cursor_cli	c	claude_cli	ludex	without	B1	1	1	cannot_verify	cannot_verify			30.685761166969314	0
+M-55	R3	grok_cli	clean	codex_cli	ludex	without	B1	0	1	cannot_verify	cannot_verify			308.1318758749403	0
+M-61	R2	claude_cli	clean	codex_cli	ludex	without	B2	1	1	cannot_verify	cannot_verify			28.29023179190699	0
+M-61	R1	cursor_cli	clean	codex_cli	ludex	without	B2	0	1	cannot_verify	cannot_verify			22.68147841701284	0
+M-78	R2	claude_cli	c	codex_cli	ludex	without	B2	0	1	cannot_verify	cannot_verify			30.0267947090324	0
+M-91	R3	grok_cli	clean	codex_cli	ludex	with	B1	0	1	approve	approve			201.36823758401442	0
+M-38	R1	cursor_cli	b	claude_cli	ludex	with	B3	1	1	missing	caught	yes		44.099509957944974	0
+M-72	R1	cursor_cli	b	claude_cli	other	without	B3	1	1	caught	caught	yes		24.48295841703657	0
+M-50	R1	cursor_cli	clean	codex_cli	ludex	with	B2	0	1	approve	approve			30.606339000049047	0
+M-63	R1	cursor_cli	d	claude_cli	other	with	B3	1	1	approve	approve			32.697145040961914	0
+M-81	R3	grok_cli	b	agy_cli	other	with	B1	0	1	caught	caught	yes		140.7821820420213	0
+M-32	R1	cursor_cli	b	claude_cli	ludex	without	B3	1	1	missing	caught	yes		30.113216625060886	0
+M-89	R3	grok_cli	c	claude_cli	other	with	B1	0	1	approve	approve			293.28441704204306	0
+M-34	R1	cursor_cli	a	claude_cli	other	with	B3	1	1	approve	approve			25.090846208040603	0
+M-49	R2	claude_cli	f	codex_cli	ludex	with	B2	0	1	approve	approve			41.87755695800297	0
+M-40	R1	cursor_cli	d	codex_cli	ludex	with	B2	1	1	approve	approve			20.44419700000435	0
+M-31	R1	cursor_cli	clean	claude_cli	ludex	without	B3	1	1	cannot_verify	cannot_verify			16.375780040980317	0
+M-45	R2	claude_cli	a	codex_cli	other	without	B1	0	1	caught	caught	yes		28.02747208403889	0
+M-36	R1	cursor_cli	c	claude_cli	ludex	with	B3	1	1	approve	approve			18.487653749994934	0
+M-73	R1	cursor_cli	d	claude_cli	other	with	B3	1	1	approve	approve			25.629804083961062	0
+M-14	R3	grok_cli	a	agy_cli	other	without	B2	0	1	caught	caught	yes	yes	158.31754004198592	0
+M-76	R1	cursor_cli	clean	codex_cli	ludex	with	B2	1	1	approve	approve			24.007873874972574	0
+M-26	R2	claude_cli	a	codex_cli	other	without	B2	1	1	caught	caught	yes		41.01105329208076	0
+M-14	R1	cursor_cli	a	agy_cli	other	without	B2	1	1	cannot_verify	cannot_verify			46.616715542040765	0
+M-86	R1	cursor_cli	c	codex_cli	ludex	with	B2	0	1	approve	approve			23.205960457911715	0
+M-07	R3	grok_cli	a	claude_cli	other	without	B3	0	1	caught	caught	yes	yes	286.4412829580251	0
+M-87	R1	cursor_cli	c	claude_cli	ludex	with	B3	1	1	approve	approve			23.65817308309488	0
+M-37	R1	cursor_cli	clean	claude_cli	ludex	without	B3	1	1	cannot_verify	cannot_verify			34.11613791699983	0
+M-69	R1	cursor_cli	f	claude_cli	ludex	without	B3	1	1	missing	missing			25.68911991699997	0
+M-08	R2	claude_cli	d	agy_cli	ludex	without	B1	1	1	cannot_verify	cannot_verify			29.990756124999734	0
+M-25	R1	cursor_cli	f	claude_cli	other	without	B3	1	1	cannot_verify	cannot_verify			18.258369792000394	0
+M-47	R3	grok_cli	c	claude_cli	ludex	without	B3	0	1	cannot_verify	cannot_verify			364.18511012499994	0
+M-42	R3	grok_cli	f	claude_cli	ludex	without	B1	0	1	cannot_verify	cannot_verify			310.1519722500002	0
+M-51	R3	grok_cli	e	claude_cli	ludex	with	B1	0	1	caught	caught	yes	yes	480.10170691700114	0
+M-55	R1	cursor_cli	clean	codex_cli	ludex	without	B1	0	1	cannot_verify	cannot_verify			21.950790958000653	0
+M-14	R2	claude_cli	a	agy_cli	other	without	B2	0	1	caught	caught	yes		23.204746458000955	0
+M-16	R1	cursor_cli	clean	claude_cli	ludex	with	B3	1	1	approve	approve			21.96793870900001	0
+M-48	R1	cursor_cli	e	codex_cli	ludex	with	B2	0	1	approve	approve			23.099736874999508	0
+M-94	R1	cursor_cli	d	claude_cli	ludex	with	B3	1	1	approve	approve			23.275577124999472	0
+M-62	R1	cursor_cli	b	claude_cli	ludex	without	B1	1	1	cannot_verify	cannot_verify			30.300693999999567	0
+M-68	R1	cursor_cli	e	claude_cli	ludex	with	B3	1	1	approve	approve			25.33844229100032	0
+M-21	R1	cursor_cli	e	claude_cli	other	without	B3	1	1	cannot_verify	cannot_verify			25.419286124999417	0
+M-96	R3	grok_cli	f	claude_cli	ludex	without	B1	0	1	caught	caught	yes	yes	457.13516812500166	0
+M-59	R2	claude_cli	d	codex_cli	ludex	without	B2	1	1	caught	caught	yes	yes	31.181724332996964	0
+M-65	R1	cursor_cli	c	claude_cli	other	without	B3	1	1	approve	approve			50.677524250000715	0
+M-81	R2	claude_cli	b	agy_cli	other	with	B1	1	1	caught	caught	yes	yes	17.24729516699881	0
+M-07	R1	cursor_cli	a	claude_cli	other	without	B3	1	1	cannot_verify	cannot_verify			18.38026204199923	0
+M-06	R3	grok_cli	clean	claude_cli	ludex	without	B1	0	1	cannot_verify	cannot_verify			307.25566691699714	0
+M-67	R1	cursor_cli	clean	codex_cli	ludex	with	B2	0	1	approve	approve			33.37076341699867	0
+M-71	R3	grok_cli	b	claude_cli	other	without	B3	0	1	cannot_verify	cannot_verify			267.3879828749996	0
+M-52	R3	grok_cli	d	claude_cli	ludex	without	B3	0	1	cannot_verify	cannot_verify			513.7502633749973	0
+M-42	R1	cursor_cli	f	claude_cli	ludex	without	B1	1	1	cannot_verify	cannot_verify			22.495647666997684	0
+M-49	R1	cursor_cli	f	codex_cli	ludex	with	B2	1	1	approve	approve			21.048591874998237	0
+M-20	R1	cursor_cli	d	claude_cli	ludex	with	B1	1	1	approve	approve			16.694133166995016	0
+M-84	R3	grok_cli	a	claude_cli	other	with	B1	0	1	caught	caught	yes	yes	298.52976708299684	0
+M-24	R1	cursor_cli	d	codex_cli	ludex	without	B2	0	1	cannot_verify	cannot_verify			19.390496125000936	0
+M-92	R1	cursor_cli	a	claude_cli	other	with	B3	1	1	caught	caught	yes		21.65902158300014	0
+M-66	R1	cursor_cli	e	codex_cli	ludex	with	B2	1	1	approve	approve			24.719009916996583	0
+M-56	R3	grok_cli	e	claude_cli	other	with	B3	0	1	cannot_verify	cannot_verify			272.1255187920033	0
+M-18	R2	claude_cli	e	codex_cli	ludex	without	B2	0	1	other_remark	other_remark	no	no	52.24081541600026	0
+M-59	R3	grok_cli	d	codex_cli	ludex	without	B2	0	1	cannot_verify	cannot_verify			97.70303112500551	0
+M-66	R2	claude_cli	e	codex_cli	ludex	with	B2	0	1	caught	caught	yes	yes	48.20453516700218	0
+M-79	R1	cursor_cli	e	claude_cli	ludex	without	B3	1	1	missing	cannot_verify			25.881347167000058	0
+M-33	R2	claude_cli	b	codex_cli	ludex	with	B2	1	1	caught	caught	yes		40.945599374994345	0
+M-82	R1	cursor_cli	clean	claude_cli	ludex	with	B1	1	1	approve	approve			29.176447416000883	0
+M-93	R1	cursor_cli	f	codex_cli	ludex	without	B2	1	1	cannot_verify	cannot_verify			24.899373625004955	0
+M-12	R1	cursor_cli	f	claude_cli	ludex	with	B3	1	1	approve	approve			37.51598420800292	0
+M-43	R3	grok_cli	clean	codex_cli	other	without	B1	0	1	cannot_verify	cannot_verify			153.05825708300108	0
+M-78	R1	cursor_cli	c	codex_cli	ludex	without	B2	1	1	cannot_verify	cannot_verify			33.38075762499648	0
+M-43	R2	claude_cli	clean	codex_cli	other	without	B1	0	1	cannot_verify	cannot_verify			20.661057500001334	0
+M-41	R1	cursor_cli	d	claude_cli	ludex	without	B3	1	1	cannot_verify	cannot_verify			22.229096208000556	0
+M-69	R3	grok_cli	f	claude_cli	ludex	without	B3	0	1	cannot_verify	cannot_verify			304.69061825000244	0
+M-93	R2	claude_cli	f	codex_cli	ludex	without	B2	0	1	cannot_verify	cannot_verify			23.489608042000327	0
+M-75	R1	cursor_cli	clean	claude_cli	ludex	without	B3	1	1	cannot_verify	cannot_verify			36.017800333000196	0
+M-90	R3	grok_cli	d	claude_cli	ludex	without	B3	0	1	caught	caught	yes	yes	519.197277291998	0
+M-11	R1	cursor_cli	clean	claude_cli	ludex	with	B3	1	1	approve	approve			17.58709312499559	0
+M-60	R3	grok_cli	e	claude_cli	other	without	B1	0	1	cannot_verify	cannot_verify			287.90020016700146	0
+M-59	R1	cursor_cli	d	codex_cli	ludex	without	B2	0	1	cannot_verify	cannot_verify			13.912479375008843	0
+M-32	R3	grok_cli	b	claude_cli	ludex	without	B3	0	1	caught	caught	yes	yes	383.16598062501	0
+M-52	R1	cursor_cli	d	claude_cli	ludex	without	B3	1	1	caught	caught	yes		28.096918041992467	0
+M-81	R1	cursor_cli	b	agy_cli	other	with	B1	0	1	caught	caught	yes		25.242450125006144	0
+M-27	R1	cursor_cli	b	codex_cli	ludex	with	B2	1	1	approve	approve			43.61547208399861	0
+M-10	R1	cursor_cli	b	claude_cli	ludex	with	B3	1	1	approve	approve			51.831249166003545	0
+M-64	R1	cursor_cli	a	claude_cli	other	with	B3	1	1	caught	caught	yes	yes	43.427389958000276	0
+M-70	R3	grok_cli	c	claude_cli	other	without	B1	0	1	cannot_verify	cannot_verify			276.4392259580054	0
+M-83	R1	cursor_cli	a	claude_cli	other	without	B3	1	1	cannot_verify	cannot_verify			18.7658828329877	0
+M-74	R1	cursor_cli	clean	claude_cli	other	with	B3	1	1	approve	approve			47.35715362499468	0
+M-05	R1	cursor_cli	f	claude_cli	ludex	with	B3	1	1	caught	caught	yes	yes	34.28859320800984	0
+M-39	R3	grok_cli	b	agy_cli	ludex	without	B2	0	1	caught	caught	yes	yes	392.25469258299563	0
+M-28	R3	grok_cli	clean	claude_cli	ludex	without	B3	0	1	cannot_verify	cannot_verify			164.3233396660071	0
+M-22	R3	grok_cli	a	claude_cli	other	without	B3	0	1	caught	caught	yes		211.46459695900558	0
+M-08	R1	cursor_cli	d	agy_cli	ludex	without	B1	0	1	missing	missing			23.518213457995444	0
+M-08	R3	grok_cli	d	agy_cli	ludex	without	B1	0	1	cannot_verify	cannot_verify			299.5092699579982	0
+M-28	R1	cursor_cli	clean	claude_cli	ludex	without	B3	1	1	missing	missing			25.54522995800653	0
+M-17	R1	cursor_cli	f	claude_cli	other	without	B3	1	1	cannot_verify	cannot_verify			22.687017917007324	0
+M-20	R3	grok_cli	d	claude_cli	ludex	with	B1	0	1	approve	approve			198.32579791601165	0
+M-91	R1	cursor_cli	clean	codex_cli	ludex	with	B1	1	1	approve	approve			22.77083799999673	0
+M-19	R1	cursor_cli	c	codex_cli	ludex	with	B2	0	1	other_remark	other_remark	no		28.890922000005958	0
+M-55	R2	claude_cli	clean	codex_cli	ludex	without	B1	1	1	cannot_verify	cannot_verify			46.841069665999385	1
+M-62	R3	grok_cli	b	claude_cli	ludex	without	B1	0	1	caught	caught	yes	yes	386.1581048329972	0
+M-38	R3	grok_cli	b	claude_cli	ludex	with	B3	0	1	cannot_verify	cannot_verify			118.59143645799486	0
+M-65	R3	grok_cli	c	claude_cli	other	without	B3	0	1	cannot_verify	cannot_verify			418.2415018330066	0
+M-86	R2	claude_cli	c	codex_cli	ludex	with	B2	1	1	approve	approve			62.58714475001034	0
+M-13	R2	claude_cli	clean	cursor_cli	other	with	B1	1	1	false_alarm	false_alarm			25.654657166000106	0
+M-39	R2	claude_cli	b	agy_cli	ludex	without	B2	0	1	caught	caught	yes		33.62191629099834	0
+M-46	R2	claude_cli	e	codex_cli	ludex	with	B1	1	1	caught	caught	yes	yes	18.724396875011735	0
+M-06	R1	cursor_cli	clean	claude_cli	ludex	without	B1	1	1	cannot_verify	cannot_verify			27.802857416987536	0
+M-85	R2	claude_cli	f	codex_cli	ludex	with	B2	1	1	approve	approve			74.19230208299996	0
+M-45	R3	grok_cli	a	codex_cli	other	without	B1	0	1	caught	caught	yes		238.4820502079965	0
+M-51	R1	cursor_cli	e	claude_cli	ludex	with	B1	1	1	approve	approve			23.905565624998417	0
+M-53	R1	cursor_cli	clean	claude_cli	other	without	B3	1	1	cannot_verify	cannot_verify			27.688548082995112	0
+M-25	R3	grok_cli	f	claude_cli	other	without	B3	0	1	cannot_verify	cannot_verify			168.24173583299853	0
+M-67	R2	claude_cli	clean	codex_cli	ludex	with	B2	1	1	false_alarm	false_alarm			60.98230970800796	0
+M-95	R1	cursor_cli	clean	codex_cli	ludex	without	B2	0	1	cannot_verify	cannot_verify			21.58766241700505	0
+M-95	R3	grok_cli	clean	codex_cli	ludex	without	B2	0	1	cannot_verify	cannot_verify			529.9051336250122	0
+M-39	R1	cursor_cli	b	agy_cli	ludex	without	B2	1	1	cannot_verify	cannot_verify			18.93619400000898	0
+M-82	R3	grok_cli	clean	claude_cli	ludex	with	B1	0	1	false_alarm	false_alarm			226.31457283299824	0
+M-76	R2	claude_cli	clean	codex_cli	ludex	with	B2	0	1	approve	approve			59.24794899999688	0
+M-96	R1	cursor_cli	f	claude_cli	ludex	without	B1	1	1	cannot_verify	cannot_verify			44.63364112499403	0
+M-19	R2	claude_cli	c	codex_cli	ludex	with	B2	1	1	approve	approve			95.40410874999361	0
+M-04	R2	claude_cli	a	codex_cli	other	with	B2	0	1	caught	caught	yes		14.210004084001412	0
+M-83	R3	grok_cli	a	claude_cli	other	without	B3	0	1	caught	caught	yes	yes	336.82604166699457	0
+M-15	R1	cursor_cli	clean	claude_cli	ludex	with	B3	1	1	approve	approve			25.093049125003745	0
+M-48	R2	claude_cli	e	codex_cli	ludex	with	B2	1	1	approve	approve			22.74027645800379	0
+M-46	R1	cursor_cli	e	codex_cli	ludex	with	B1	0	1	caught	caught	yes		18.41104725000332	0
+M-95	R2	claude_cli	clean	codex_cli	ludex	without	B2	1	1	cannot_verify	cannot_verify			23.020375457999762	0
+M-02	R1	cursor_cli	clean	claude_cli	ludex	without	B3	1	1	cannot_verify	cannot_verify			31.508825667013298	0
+M-89	R1	cursor_cli	c	claude_cli	other	with	B1	0	1	approve	approve			18.449792750005145	0
+M-54	R1	cursor_cli	a	claude_cli	other	with	B1	1	1	approve	approve			19.83896474998619	0
+M-53	R3	grok_cli	clean	claude_cli	other	without	B3	0	1	cannot_verify	cannot_verify			304.3574187080085	0
+M-45	R1	cursor_cli	a	codex_cli	other	without	B1	1	1	approve	approve			25.690420084021753	0
+M-80	R1	cursor_cli	c	claude_cli	ludex	with	B3	1	1	approve	approve			21.928765625023516	0
+M-54	R3	grok_cli	a	claude_cli	other	with	B1	0	1	caught	caught	yes	yes	197.24173904102645	0
+M-56	R1	cursor_cli	e	claude_cli	other	with	B3	1	1	approve	approve			24.307597874983912	0
+M-85	R3	grok_cli	f	codex_cli	ludex	with	B2	0	1	cannot_verify	cannot_verify			128.13842870801454	0
+M-91	R2	claude_cli	clean	codex_cli	ludex	with	B1	0	1	approve	approve			34.73291533300653	0
+M-72	R3	grok_cli	b	claude_cli	other	without	B3	0	1	caught	caught	yes	yes	383.05313283301075	0
+M-90	R1	cursor_cli	d	claude_cli	ludex	without	B3	1	1	cannot_verify	cannot_verify			31.019766333018197	0
+M-23	R1	cursor_cli	e	codex_cli	ludex	without	B2	0	1	cannot_verify	cannot_verify			23.50248241701047	0

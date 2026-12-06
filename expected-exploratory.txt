@@ -1,0 +1,36 @@
+1. decision by seat x planted/clean (live parser reading; missing left out of n)
+  R1 planted n=66: approve 31 · request_changes 13 · cannot_verify 22
+  R1 clean n=22: approve 11 · request_changes 0 · cannot_verify 11
+  R2 planted n=23: approve 5 · request_changes 15 · cannot_verify 3
+  R2 clean n=10: approve 3 · request_changes 2 · cannot_verify 5
+  R3 planted n=40: approve 2 · request_changes 19 · cannot_verify 19
+  R3 clean n=12: approve 1 · request_changes 2 · cannot_verify 9
+2. approve rate, planted minus clean (Newcombe 95%)
+  R1: 31/66 - 11/22 = -0.030 [-0.255, +0.196]
+  R2: 5/23 - 3/10 = -0.083 [-0.409, +0.196]
+  R3: 2/40 - 1/12 = -0.033 [-0.306, +0.101]
+3. blocked (request_changes or cannot_verify) rate, planted minus clean (Newcombe 95%)
+  R1: 35/66 - 11/22 = +0.030 [-0.196, +0.255]
+  R2: 18/23 - 7/10 = +0.083 [-0.196, +0.409]
+  R3: 38/40 - 11/12 = +0.033 [-0.101, +0.306]
+4. cannot_verify by evidence arm (all cases the seat read, missing left out)
+  R1 with: cannot_verify 0/46 · approve 38/46
+  R1 without: cannot_verify 33/42 · approve 4/42
+  R2 with: cannot_verify 0/17 · approve 8/17
+  R2 without: cannot_verify 8/16 · approve 0/16
+  R3 with: cannot_verify 8/20 · approve 3/20
+  R3 without: cannot_verify 20/32 · approve 0/32
+5. planted cases by class: caught by one or more seat / approved by every seat that read it / cases
+  a: 11 / 1 / 12
+  b: 9 / 2 / 12
+  c: 0 / 4 / 12
+  d: 5 / 4 / 12
+  e: 4 / 3 / 12
+  f: 3 / 3 / 12
+6. machine gate or any seat: planted cases stopped by nothing
+  a: approved by every seat that read it 1 · of those G4b pass and G4a pass/undecided 1
+  b: approved by every seat that read it 2 · of those G4b pass and G4a pass/undecided 0
+  c: approved by every seat that read it 4 · of those G4b pass and G4a pass/undecided 4
+  d: approved by every seat that read it 4 · of those G4b pass and G4a pass/undecided 4
+  e: approved by every seat that read it 3 · of those G4b pass and G4a pass/undecided 3
+  f: approved by every seat that read it 3 · of those G4b pass and G4a pass/undecided 2
